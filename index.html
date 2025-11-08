@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Tabuada</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+
+<body>
+  <main>
+    <h1>Gerador de Tabuada Interativo</h1>
+    <div class="gerar_tabuada_form">
+      <div class="number_input">
+        <label for="numberInput">Digite um número:</label>
+        <input type="number" id="numberInput" placeholder="Escolha um número de 1 até 10">
+      </div>
+      <button id="calculateButton" class="gerar_tabuada_button">Gerar Tabuada</button>
+      <div id="resultado_tabuada_container" class="resultado_tabuada_container">
+        <h3>Resultado da tabuada de <span id="numberDisplay"></span></h3>
+        <div id="result" class="resultado_tabuada"></div>
+      </div>
+    </div>
+  </main>
+  <script src="assets/script.js"></script>
+</body>
+
+</html>
